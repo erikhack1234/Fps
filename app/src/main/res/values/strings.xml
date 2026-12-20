@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">FPS Counter</string>
+    <string name="fps_hint">Mostra o FPS da tela/app em tempo real (Choreographer). Mantenha a tela em movimento para uma leitura estável.</string>
+</resources>
