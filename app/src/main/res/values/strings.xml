@@ -1,4 +1,8 @@
 <resources>
     <string name="app_name">FPS Counter</string>
-    <string name="fps_hint">Mostra o FPS da tela/app em tempo real (Choreographer). Mantenha a tela em movimento para uma leitura estável.</string>
+    <string name="start_overlay">Iniciar contador (overlay)</string>
+    <string name="stop_overlay">Parar contador</string>
+    <string name="ready_status">Mostra um contador de FPS no canto da tela, por cima de outros apps. É preciso permitir a sobreposição.</string>
+    <string name="permission_needed">Permita "Exibir sobre outros apps" para o FPS Counter e depois volte e toque em Iniciar.</string>
+    <string name="overlay_running">Contador ativo. Você pode arrastar o número pelo canto da tela.</string>
 </resources>
